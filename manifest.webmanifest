@@ -1,0 +1,10 @@
+{
+  "name": "INCOGNITO — Party Game",
+  "short_name": "INCOGNITO",
+  "description": "El juego social del impostor.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#100d18",
+  "theme_color": "#100d18",
+  "lang": "es"
+}
