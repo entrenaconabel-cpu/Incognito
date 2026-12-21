@@ -1,10 +1,11 @@
 {
-  "name": "INCOGNITO — Party Game",
+  "name": "INCOGNITO — Juego del impostor",
   "short_name": "INCOGNITO",
-  "description": "El juego social del impostor.",
+  "description": "Juego presencial de palabras y sospechas.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#100d18",
   "theme_color": "#100d18",
-  "lang": "es"
+  "icons": []
 }
